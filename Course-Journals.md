@@ -1,1 +1,0 @@
-This is where the tech journals will be
