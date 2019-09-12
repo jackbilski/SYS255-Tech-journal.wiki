@@ -1,1 +1,0 @@
-This is where the Tech journal pages will be 
